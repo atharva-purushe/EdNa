@@ -1,0 +1,200 @@
+{
+    "station": "Station A",
+    "total_reads": 5000,
+    "known_species_count": 15,
+    "novel_clusters_count": 16,
+    "species_abundance": {
+        "Noctiluca_scintillans": 368,
+        "Chelonia_mydas": 394,
+        "Caulerpa_taxifolia": 477,
+        "Gadus_morhua": 295,
+        "Vibrio_coralliilyticus": 272,
+        "Carcharhinus_melanopterus": 340,
+        "Alexandrium_fundyense": 157,
+        "Thunnus_albacares": 134,
+        "Sardina_pilchardus": 278,
+        "Acropora_cervicornis": 70,
+        "Karenia_brevis": 260,
+        "Delphinus_delphis": 54,
+        "Symbiodinium_microadriaticum": 66,
+        "Penaeus_monodon": 35,
+        "Scomber_scombrus": 10
+    },
+    "diversity": {
+        "shannon": 2.4502827215382674,
+        "simpson": 0.9033604099339098,
+        "novelty_index": 0.357871574314863
+    },
+    "hab_warning": {
+        "alert_level": "YELLOW",
+        "flagged_species": [
+            {
+                "species": "Noctiluca_scintillans",
+                "count": 368,
+                "percentage": 11.46,
+                "risk_level": "YELLOW"
+            },
+            {
+                "species": "Karenia_brevis",
+                "count": 260,
+                "percentage": 8.1,
+                "risk_level": "YELLOW"
+            }
+        ]
+    },
+    "fisheries": {
+        "overall_status": "MONITORING",
+        "total_commercial_reads": 752,
+        "stocks": {
+            "Thunnus_albacares": {
+                "current_count": 134,
+                "baseline_expected": 50,
+                "status": "HEALTHY",
+                "recruitment_index": 0.5
+            },
+            "Sardina_pilchardus": {
+                "current_count": 278,
+                "baseline_expected": 150,
+                "status": "HEALTHY",
+                "recruitment_index": 0.58
+            },
+            "Scomber_scombrus": {
+                "current_count": 10,
+                "baseline_expected": 100,
+                "status": "DEPLETED (Critical)",
+                "recruitment_index": 0.12
+            },
+            "Penaeus_monodon": {
+                "current_count": 35,
+                "baseline_expected": 80,
+                "status": "DEPLETED (Critical)",
+                "recruitment_index": 0.19
+            },
+            "Gadus_morhua": {
+                "current_count": 295,
+                "baseline_expected": 60,
+                "status": "HEALTHY",
+                "recruitment_index": 0.44
+            }
+        }
+    },
+    "reef_health": {
+        "score_0_to_100": 54.9,
+        "status": "FAIR (Showing stress)",
+        "metrics": {
+            "diversity_contribution": 49.0,
+            "stressor_penalty_deduction": 30.0,
+            "bleaching_penalty_deduction": 4.1,
+            "stressor_abundance_pct": 23.3
+        }
+    },
+    "bioprospecting": {
+        "novelty_index": 0.3579,
+        "potential_rating": "HIGH",
+        "target_clusters": [
+            {
+                "id": "Novel_Cluster_3",
+                "size": 265,
+                "nearest_relative": "Vibrio_coralliilyticus",
+                "nearest_distance": 0.6975141763687134
+            },
+            {
+                "id": "Novel_Cluster_10",
+                "size": 263,
+                "nearest_relative": "Chelonia_mydas",
+                "nearest_distance": 0.6945104598999023
+            },
+            {
+                "id": "Novel_Cluster_0",
+                "size": 245,
+                "nearest_relative": "Acropora_cervicornis",
+                "nearest_distance": 0.686825156211853
+            },
+            {
+                "id": "Novel_Cluster_12",
+                "size": 223,
+                "nearest_relative": "Acropora_cervicornis",
+                "nearest_distance": 0.6927441358566284
+            },
+            {
+                "id": "Novel_Cluster_13",
+                "size": 205,
+                "nearest_relative": "Acropora_cervicornis",
+                "nearest_distance": 0.6909983158111572
+            },
+            {
+                "id": "Novel_Cluster_1",
+                "size": 133,
+                "nearest_relative": "Noctiluca_scintillans",
+                "nearest_distance": 0.6756031513214111
+            },
+            {
+                "id": "Novel_Cluster_14",
+                "size": 123,
+                "nearest_relative": "Vibrio_coralliilyticus",
+                "nearest_distance": 0.6759588122367859
+            },
+            {
+                "id": "Novel_Cluster_9",
+                "size": 69,
+                "nearest_relative": "Chelonia_mydas",
+                "nearest_distance": 0.6608289480209351
+            },
+            {
+                "id": "Novel_Cluster_7",
+                "size": 61,
+                "nearest_relative": "Sardina_pilchardus",
+                "nearest_distance": 0.676588773727417
+            },
+            {
+                "id": "Novel_Cluster_15",
+                "size": 52,
+                "nearest_relative": "Alexandrium_fundyense",
+                "nearest_distance": 0.6625403165817261
+            },
+            {
+                "id": "Novel_Cluster_5",
+                "size": 51,
+                "nearest_relative": "Vibrio_coralliilyticus",
+                "nearest_distance": 0.6648265719413757
+            },
+            {
+                "id": "Novel_Cluster_11",
+                "size": 35,
+                "nearest_relative": "Sardina_pilchardus",
+                "nearest_distance": 0.6740406155586243
+            },
+            {
+                "id": "Novel_Cluster_2",
+                "size": 25,
+                "nearest_relative": "Carcharhinus_melanopterus",
+                "nearest_distance": 0.6671431064605713
+            },
+            {
+                "id": "Novel_Cluster_6",
+                "size": 21,
+                "nearest_relative": "Carcharhinus_melanopterus",
+                "nearest_distance": 0.6790416836738586
+            },
+            {
+                "id": "Novel_Cluster_8",
+                "size": 11,
+                "nearest_relative": "Noctiluca_scintillans",
+                "nearest_distance": 0.6532832980155945
+            },
+            {
+                "id": "Novel_Cluster_4",
+                "size": 7,
+                "nearest_relative": "Alexandrium_fundyense",
+                "nearest_distance": 0.6620445251464844
+            }
+        ]
+    },
+    "mpa_monitor": {
+        "bray_curtis_dissimilarity": 0.3647,
+        "shannon_inside": 2.45,
+        "shannon_outside": 2.47,
+        "diversity_difference": -0.02,
+        "effectiveness_status": "NEUTRAL"
+    }
+}
